@@ -2,6 +2,8 @@
 
 Bu, **HTML, CSS və saf JavaScript** üzərində qurulmuş BDA nümayiş layihəsidir. İnterfeys ilkin `ABB.pdf` prototipi əsasında [Figma-dakı ABB-web](https://www.figma.com/design/gkOJILonA6fhtwvTC8CQdf/ABB-web?node-id=0-1) faylından hazırlanıb. Müştəri interfeysi Azərbaycan, səfirlik paneli isə ingilis dilindədir. Animasiyaların mənbələri, yoxlamalar və dəqiqlik məhdudiyyətləri [MOTION.md](MOTION.md) faylında təsvir olunub.
 
+[Portfolioda layihənin təsviri](https://kamilkerimov.com/work/abb-digital-documents/)
+
 ## İşə salma
 
 **Backend ilə:** Node.js 18+ və JDK 21+ tələb olunur. Aşağıdakı əmri icra edin və **http://localhost:4173** ünvanını açın:
